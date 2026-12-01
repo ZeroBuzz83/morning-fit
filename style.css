@@ -17,3 +17,6 @@ nav button{min-width:0;padding:6px 3px;font-size:11px}nav button span{font-size:
 
 /* Newly created library items remain visibly selected when returning to a picker. */
 .picker-selected{border:1px solid var(--accent);background:#20342f}.picker-selected button{white-space:normal}.picker-card.picker-selected .row{align-items:center}.category-editor p{margin-top:5px}.category-editor #routine-category-preview{font-size:13px}
+
+/* Compact movement cards: tap exercise name to choose, edit for full settings. */
+.routine-movement{padding:12px 14px}.movement-name-row{align-items:center;gap:8px;margin:2px 0}.movement-name-row .movement-name{min-width:0;flex:1;margin:0;min-height:44px;font-size:15px;font-weight:700}.movement-name-row>button:last-child{flex-shrink:0;min-height:44px}.routine-movement .loggrid label{margin-top:6px}.routine-movement .row .quiet{padding:5px 8px;min-height:32px}.routine-movement .muted{font-size:12px}
