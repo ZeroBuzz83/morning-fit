@@ -1,5 +1,5 @@
-const CACHE='morning-fit-v2.1.2';
-const ASSETS=['./','./index.html','./style.css','./app.js','./config.js','./cloud.js','./cloud.js?v=2.1.2','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='morning-fit-v2.1.3';
+const ASSETS=['./','./index.html','./style.css','./app.js','./app.js?v=2.1.3','./config.js','./cloud.js','./cloud.js?v=2.1.2','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('morning-fit-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
