@@ -20,3 +20,6 @@ nav button{min-width:0;padding:6px 3px;font-size:11px}nav button span{font-size:
 
 /* Compact movement cards: tap exercise name to choose, edit for full settings. */
 .routine-movement{padding:12px 14px}.movement-name-row{align-items:center;gap:8px;margin:2px 0}.movement-name-row .movement-name{min-width:0;flex:1;margin:0;min-height:44px;font-size:15px;font-weight:700}.movement-name-row>button:last-child{flex-shrink:0;min-height:44px}.routine-movement .loggrid label{margin-top:6px}.routine-movement .row .quiet{padding:5px 8px;min-height:32px}.routine-movement .muted{font-size:12px}
+
+/* Read-only compact timing summary on routine movement cards. */
+.routine-movement{padding:9px 12px}.movement-times{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);margin-top:5px}.movement-times b{font-size:12px;color:var(--accent)}.movement-times .movement-rest b{color:#8fc9ff}.movement-name-row .movement-name{font-size:14px;min-height:38px;padding:7px 10px}.movement-name-row>button:last-child{font-size:12px;min-height:38px;padding:7px 9px}.routine-movement .row .quiet{min-height:28px;padding:3px 7px}
