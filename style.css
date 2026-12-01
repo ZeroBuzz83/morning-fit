@@ -14,3 +14,6 @@ nav button{min-width:0;padding:6px 3px;font-size:11px}nav button span{font-size:
 
 /* Category filters and compact multi-category editor. */
 .category-line{display:block;margin-top:5px;color:var(--accent);font-size:11px;line-height:1.5}.category-filter{margin-bottom:12px}.category-editor{border:1px solid var(--line);border-radius:10px;padding:10px;margin:12px 0}.category-editor summary{font-size:13px;color:var(--muted);cursor:pointer;overflow-wrap:anywhere}.category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:6px 10px;margin-top:10px}.category-check{display:flex;align-items:center;gap:6px;margin:0;font-size:12px;color:var(--ink);min-height:30px}.category-check input[type=checkbox]{flex-shrink:0;width:20px;min-height:20px;margin:0}
+
+/* Newly created library items remain visibly selected when returning to a picker. */
+.picker-selected{border:1px solid var(--accent);background:#20342f}.picker-selected button{white-space:normal}.picker-card.picker-selected .row{align-items:center}.category-editor p{margin-top:5px}.category-editor #routine-category-preview{font-size:13px}
