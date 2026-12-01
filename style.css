@@ -8,3 +8,6 @@
 
 /* Five-tab mobile navigation and compact weekly routine legend. */
 nav button{min-width:0;padding:6px 3px;font-size:11px}nav button span{font-size:20px}.week-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px 12px;font-size:12px}.week-legend .row{gap:7px}.week-legend .number{flex-shrink:0;min-width:24px;width:24px;height:24px;font-size:12px}.card .week{gap:4px}.card .week button{border-radius:9px}.card .details{margin-top:12px}@media(max-width:360px){nav button{font-size:10px}.week-legend{grid-template-columns:1fr}.card .week button{font-size:10px}}
+
+/* Browse library pickers instead of long select menus. */
+.library-choose{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;margin:5px 0 8px}.library-choose span:first-child{min-width:0;overflow-wrap:anywhere}.library-choose span:last-child{font-size:24px;color:var(--accent);line-height:1}.picker-card{margin-top:8px}.picker-card .row{align-items:center}.picker-card button{flex-shrink:0}.picker-card .details{margin-top:8px}#picker-search{margin-bottom:12px}.picker-card .grow{overflow-wrap:anywhere}
