@@ -5,3 +5,6 @@
 /* Guided timer status is outside the ring to avoid clipping on narrow phones. */
 .timer-status{display:block;margin:5px auto 0;font-size:12px;line-height:1.45;letter-spacing:1px;font-weight:800;text-transform:uppercase;text-align:center;overflow-wrap:anywhere}
 .workout-controls{gap:8px}.workout-controls button{white-space:nowrap;min-width:0}.workout-controls .outline{padding:10px 12px}@media(max-width:360px){.workout-controls{gap:6px}.workout-controls button{padding:10px 8px;font-size:14px}}
+
+/* Five-tab mobile navigation and compact weekly routine legend. */
+nav button{min-width:0;padding:6px 3px;font-size:11px}nav button span{font-size:20px}.week-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px 12px;font-size:12px}.week-legend .row{gap:7px}.week-legend .number{flex-shrink:0;min-width:24px;width:24px;height:24px;font-size:12px}.card .week{gap:4px}.card .week button{border-radius:9px}.card .details{margin-top:12px}@media(max-width:360px){nav button{font-size:10px}.week-legend{grid-template-columns:1fr}.card .week button{font-size:10px}}
